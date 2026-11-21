@@ -144,7 +144,8 @@ int main(){
 				}
 				case 3:{
 				cout<<"Thank you!"<<endl;
-				break;
+//				break;
+				return 0;
 			}
 			default:{
 				cout<<"Invalid choice"<<endl;
