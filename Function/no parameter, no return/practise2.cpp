@@ -1,0 +1,22 @@
+#include<iostream>
+using namespace std;
+int num1,num2,num3;
+
+void find(){
+	cout<<"Enter num1: ";cin>>num1;	
+	cout<<"Enter num2: ";cin>>num2;	
+	cout<<"Enter num3: ";cin>>num3;	
+	
+	if(num1>num2 && num1>num3){
+		cout<<"The largest number is: "<<num1<<endl;
+	}else if(num2>num1 && num2>num3){
+		cout<<"The largest number is: "<<num2<<endl;
+	}else{
+		cout<<"The largest number is: "<<num3<<endl;
+	}
+}
+
+int main(){
+	find();
+	return 0;
+}
