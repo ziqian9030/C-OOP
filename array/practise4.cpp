@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-
+bool found=false;
 int id[5];
 string name[5];
 float score[5];
@@ -34,7 +34,27 @@ int main(){
 					cout<<"Student Score: "<<score[i]<<endl;
 					cout<<"----------------------------------"<<endl;
 				}
-
+				break;
+			}
+			case 3:{
+				int search;
+				cout<<"Enter Student to search: ";cin>>search;
+				for(int i=0;i<count;i++){
+					if(search== id[i]){
+						cout<<"Student ID: "<<id[i]<<endl;
+						cout<<"Student Name: "<<name[i]<<endl;
+						cout<<"Student Score: "<<score[i]<<endl;
+						cout<<"----------------------------------"<<endl;
+						found=true;
+					}
+				}
+				if(found==false){
+					cout<<"No student found"<<endl;
+				}
+				break;
+			}
+			case 4:{
+				return 0;
 				break;
 			}
 		}
